@@ -160,3 +160,11 @@ Copyright Holger Krekel and others, 2004.
 Distributed under the terms of the `MIT`_ license, pytest is free and open source software.
 
 .. _`MIT`: https://github.com/pytest-dev/pytest/blob/main/LICENSE
+
+Collection audit study
+----------------------
+
+This fork includes an opt-in `pytest collection audit study
+<studies/pytest-collection-audit/README.md>`_ for trusted synthetic fixtures.
+It records collected counts by relative file and uses the recorded pytest
+source revision ead31721f3a48e0e51a9f0f7c661b77a93386e62.
